@@ -35,6 +35,7 @@ gh workflow run agent-testers.yml -f llm_base_url=https://openrouter.ai/api -f m
 | Z.ai (GLM) | `https://api.z.ai/api/anthropic` | Check the model you pick |
 | MiniMax | `https://api.minimax.io/anthropic` | Some models only |
 | Alibaba Cloud (Qwen) | `https://dashscope-intl.aliyuncs.com/apps/anthropic` | Check the model you pick |
+| Xiaomi MiMo | `https://token-plan-ams.xiaomimimo.com/anthropic` ([docs/mimo.md](mimo.md)) | Yes: `mimo-v2.6-pro` reads screenshots |
 
 Model names, prices and image support change often, and mainland China has its own endpoints: check the provider's documentation before a run.
 
